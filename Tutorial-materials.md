@@ -1,1 +1,1 @@
-First tutorial is here: 
+First tutorial is here: https://github.com/QIICR/PkModeling/files/3870911/DCE.and.3D.Slicer.Tutorial.pdf
